@@ -3,6 +3,7 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Website-ednasalam.com-58a6ff?style=flat&logo=googlechrome&logoColor=white)](https://www.ednasalam.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aql%20Edna%20Salam-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ednasalam/)
 [![npm](https://img.shields.io/badge/npm-@aqles%2Fscrollflow-CB3837?style=flat&logo=npm&logoColor=white)](https://www.npmjs.com/package/@aqles/scrollflow)
 [![PyPI](https://img.shields.io/badge/PyPI-sitevigil-3775A9?style=flat&logo=pypi&logoColor=white)](https://pypi.org/project/sitevigil/)
 [![Instagram](https://img.shields.io/badge/Instagram-@aql__es-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/aql_es)
@@ -179,6 +180,6 @@ My main site is itself a production system: a Supabase-backed project ledger and
 
 ## Connect
 
-The fastest way to see my work is to open it — every project above is live. For anything else, reach me through [ednasalam.com](https://www.ednasalam.com), [Instagram](https://instagram.com/aql_es), or [X](https://x.com/aqles).
+The fastest way to see my work is to open it — every project above is live. For anything else, reach me through [ednasalam.com](https://www.ednasalam.com), [LinkedIn](https://www.linkedin.com/in/ednasalam/), [Instagram](https://instagram.com/aql_es), or [X](https://x.com/aqles).
 
 Found a bug in one of my projects? It's not a feature, I promise — open an issue and I'll fix it.
